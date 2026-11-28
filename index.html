@@ -74,7 +74,8 @@ footer{text-align:center;padding:25px;color:#64748b;font-size:13px;margin-top:40
 <button class="filter-btn" onclick="filterCat('Accessories', this)">🕶️ Sunglasses &amp; Scarves</button>
 <button class="filter-btn" onclick="filterCat('Shoes', this)">👟 Shoes (Girls &amp; Boys)</button>
  <button class="filter-btn" onclick="filterCat('Winter', this)">🧥 Jackets &amp; Winter Wear</button>
- 
+ <button class="filter-btn" onclick="filterCat('Hoodies', this)">🧶 Hoodies &amp; Sweaters</button>
+
   
 
 </div>
@@ -365,6 +366,26 @@ const fashionData=[
 {cat:"Winter",name:"Men's & Women's Cashmere-Feel Plaid Fringe Winter Scarf",style:"Soft Luxury Unisex Cold-Weather Neck Wrap",material:"Ultra-Soft Viscose-Cashmere Blend",fit:"180cm x 35cm Classic Tassel Scarf",occasion:"Daily Winter Commute, Travel & Holiday Gifts",price:"$22",review:"Silky-soft plaid winter scarf that blocks chilly wind while adding a polished layer to any coat."},
 {cat:"Winter",name:"Women's Cropped Sherpa Fleece Half-Zip Pullover Sweatshirt",style:"Trendy Athleisure Cozy Winter Fleece Top",material:"Plush High-Pile Teddy Fleece + Kangaroo Pocket",fit:"Relaxed Cropped Fit with Cinched Waist",occasion:"Pilates, Errands, Study Sessions & Cozy Weekends",price:"$39",review:"Fan-favorite half-zip teddy fleece pullover with high collar and hidden side pockets for cold days."},
 {cat:"Winter",name:"Touchscreen Thermal Windproof Winter Gloves with Fleece Lining",style:"Smartphone-Friendly Anti-Slip Cold-Weather Gloves",material:"Water-Repellent Softshell + Conductive Fingertips",fit:"Unisex Men's & Women's Snug Elastic Cuff",occasion:"Driving, Cycling, Morning Walks & Snow Days",price:"$18",review:"Warm fleece-lined winter gloves with silicone palm grip and sensitive touchscreen thumb and index tips."},
+{cat:"Hoodies",name:"Women's Oversized Heavyweight Fleece Pullover Hoodie",style:"Relaxed Drop-Shoulder + Drawstring Hood",material:"Ultra-Soft Brushed Cotton-Blend Fleece",fit:"Oversized Cozy Fit + Kangaroo Pocket",occasion:"Casual Streetwear, Travel & Lounging"},
+{cat:"Hoodies",name:"Women's Zip-Up Crop Fleece Hoodie Jacket",style:"Cropped Silhouette + Full Metal Zipper",material:"Soft Thermal Cotton-Poly Fleece",fit:"Relaxed Cropped Fit + Ribbed Hem",occasion:"Gym Warmups, Athleisure & Daily Errands"},
+{cat:"Hoodies",name:"Women's Half-Zip Collared Sweatshirt Pullover",style:"Quarter-Zip Lapel Collar + Thumbholes",material:"Plush Fleece-Lined Cotton Blend",fit:"Oversized Slouchy Fit + Drop Shoulders",occasion:"College, Coffee Runs & Casual Outings"},
+{cat:"Hoodies",name:"Women's Aesthetic Graphic Vintage Wash Hoodie",style:"Acid-Wash Vintage Print + Ribbed Cuffs",material:"100% Heavyweight French Terry Cotton",fit:"Boyfriend Loose Fit",occasion:"Streetwear, Concerts & Weekend Hangouts"},
+{cat:"Hoodies",name:"Women's Sherpa Fleece Lined Cozy Winter Hoodie",style:"Plush Sherpa Interior + Double Hood",material:"Faux Shearling Fleece + Cotton Shell",fit:"Warm Relaxed Fit + Side Pockets",occasion:"Extreme Cold Weather & Outdoor Walks"},
+{cat:"Hoodies",name:"Women's Colorblock Striped Casual Pullover Hoodie",style:"Modern Colorblock Panels + Drawstring",material:"Breathable Soft Knit Fleece",fit:"Regular Relaxed Fit",occasion:"Everyday Casual, Travel & Campus Wear"},
+{cat:"Hoodies",name:"Men's Heavyweight Streetwear Boxy Pullover Hoodie",style:"Boxy Drop-Shoulder + Double-Lined Hood",material:"450GSM Premium Cotton Fleece",fit:"Oversized Boxy Streetwear Fit",occasion:"Daily Streetwear, Skate & Casual Wear"},
+{cat:"Hoodies",name:"Men's Athletic Tech Fleece Full-Zip Hoodie",style:"Streamlined Zip Pockets + Raglan Sleeves",material:"Lightweight Thermal Tech Fleece",fit:"Athletic Tapered Fit",occasion:"Running, Gym Training & Outdoor Sports"},
+{cat:"Hoodies",name:"Men's Vintage Washed Distressed Pullover Hoodie",style:"Sun-Faded Enzyme Wash + Raw Hem",material:"Heavyweight Loopback Cotton Terry",fit:"Relaxed Oversized Fit",occasion:"Casual Street Style & Weekend Outings"},
+{cat:"Hoodies",name:"Unisex Minimalist Essential Neutral Hoodie",style:"Clean Logo-Free Minimalist Design",material:"Organic Combed Cotton Fleece",fit:"True-to-Size Relaxed Fit",occasion:"Everyday Layering, Work-From-Home & Travel"},
+{cat:"Hoodies",name:"Women's Chunky Cable-Knit Turtleneck Sweater",style:"Classic Textured Cable-Knit + Fold Collar",material:"Soft Breathable Acrylic-Wool Blend",fit:"Slouchy Oversized Fit + Ribbed Cuffs",occasion:"Winter Dates, Office & Holiday Gatherings"},
+{cat:"Hoodies",name:"Women's Off-Shoulder Slouchy Knit Pullover Sweater",style:"Versatile Boat-Neck / Off-Shoulder Cut",material:"Lightweight Soft Viscose-Nylon Knit",fit:"Loose Draped Fit + Fitted Sleeves",occasion:"Dinner Dates, Brunch & Evening Outings"},
+{cat:"Hoodies",name:"Women's Oversized Striped V-Neck Cardigan Sweater",style:"Button-Front + Classic Breton Stripes",material:"Soft Mid-Weight Cotton-Acrylic Knit",fit:"Relaxed Boyfriend Cardigan Fit",occasion:"Layering Over Tops, Office & Casual Days"},
+{cat:"Hoodies",name:"Women's Mock-Neck Ribbed Knit Fitted Sweater Top",style:"Chic High Mock-Neck + Vertical Ribbing",material:"Stretchy Soft Modal-Blend Knit",fit:"Slim Figure-Flattering Fit",occasion:"Workwear, Blazers & Smart-Casual Looks"},
+{cat:"Hoodies",name:"Women's Cozy Fuzzy Mohair-Style Crewneck Sweater",style:"Fluffy Eyelash Texture + Pastel Tones",material:"Ultra-Soft Brushed Polyamide Knit",fit:"Relaxed Cropped-Waist Fit",occasion:"Cozy Winter Aesthetic & Party Layering"},
+{cat:"Hoodies",name:"Women's Batwing Dolman Sleeve Tunic Sweater",style:"Flowy Batwing Sleeves + Asymmetrical Hem",material:"Fine-Gauge Breathable Knit",fit:"Loose Tunic Fit (Leggings-Friendly)",occasion:"Fall Travel, Office & Everyday Comfort"},
+{cat:"Hoodies",name:"Men's Classic Cable-Knit Crewneck Fisherman Sweater",style:"Traditional Aran Cable Pattern + Rib Trim",material:"Warm Cotton-Wool Blend Yarn",fit:"Regular Classic Fit",occasion:"Smart-Casual Dinners, Fall & Winter Wear"},
+{cat:"Hoodies",name:"Men's Quarter-Zip Ribbed Collar Knit Pullover",style:"Mock-Neck Quarter-Zip + Suede Trim",material:"Fine-Gauge Merino-Blend Knit",fit:"Tailored Modern Fit",occasion:"Business Casual, Office & Golf Outings"},
+{cat:"Hoodies",name:"Men's Soft Turtleneck Slim-Fit Ribbed Sweater",style:"Sleek Fold-Over Turtleneck + Fine Rib",material:"Anti-Pilling Soft Viscose-Cotton Knit",fit:"Slim Layering Fit (Under Coats/Blazers)",occasion:"Formal Winter Events & Date Nights"},
+{cat:"Hoodies",name:"Women's Argyle Preppy V-Neck Sweater Vest",style:"Classic Diamond Argyle Pattern + V-Neck",material:"Soft Breathable Cotton-Blend Knit",fit:"Relaxed Layering Vest Fit",occasion:"Collared Shirt Layering, Campus & Preppy Style"},
 
 
 

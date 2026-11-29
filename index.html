@@ -75,6 +75,7 @@ footer{text-align:center;padding:25px;color:#64748b;font-size:13px;margin-top:40
 <button class="filter-btn" onclick="filterCat('Shoes', this)">👟 Shoes (Girls &amp; Boys)</button>
  <button class="filter-btn" onclick="filterCat('Winter', this)">🧥 Jackets &amp; Winter Wear</button>
  <button class="filter-btn" onclick="filterCat('Hoodies', this)">🧶 Hoodies &amp; Sweaters</button>
+<button class="filter-btn" onclick="filterCat('Jeans', this)">👖 Men &amp; Women Jeans</button>
 
   
 
@@ -386,6 +387,26 @@ const fashionData=[
 {cat:"Hoodies",name:"Men's Quarter-Zip Ribbed Collar Knit Pullover",style:"Mock-Neck Quarter-Zip + Suede Trim",material:"Fine-Gauge Merino-Blend Knit",fit:"Tailored Modern Fit",occasion:"Business Casual, Office & Golf Outings"},
 {cat:"Hoodies",name:"Men's Soft Turtleneck Slim-Fit Ribbed Sweater",style:"Sleek Fold-Over Turtleneck + Fine Rib",material:"Anti-Pilling Soft Viscose-Cotton Knit",fit:"Slim Layering Fit (Under Coats/Blazers)",occasion:"Formal Winter Events & Date Nights"},
 {cat:"Hoodies",name:"Women's Argyle Preppy V-Neck Sweater Vest",style:"Classic Diamond Argyle Pattern + V-Neck",material:"Soft Breathable Cotton-Blend Knit",fit:"Relaxed Layering Vest Fit",occasion:"Collared Shirt Layering, Campus & Preppy Style"},
+{cat:"Jeans",name:"Women's High-Waisted Wide-Leg Baggy Denim Jeans",style:"Trendy Loose Floor-Length Wide-Leg Cut",material:"Soft Vintage-Wash 100% Cotton Denim",fit:"High-Rise Relaxed Baggy Fit",occasion:"Streetwear, Casual Outings & Everyday Style"},
+{cat:"Jeans",name:"Women's Straight-Leg Classic Mom Jeans (High Rise)",style:"Retro Tapered Ankle + Five-Pocket Styling",material:"Rigid-Look Comfort-Stretch Cotton Denim",fit:"High-Waisted Relaxed Hip & Thigh Fit",occasion:"Coffee Runs, Campus & Casual Weekend Looks"},
+{cat:"Jeans",name:"Women's Flared Bootcut Stretch Denim Jeans",style:"70s-Inspired Subtle Flare Hem + Mid-Blue Wash",material:"Soft Sculpting Stretch Cotton-Elastane Denim",fit:"High-Rise Fitted Thigh + Flared Leg",occasion:"Date Nights, Boots Pairing & Smart-Casual Wear"},
+{cat:"Jeans",name:"Women's Ripped Distressed Boyfriend Jeans",style:"Artisan Knee Rips + Rolled Cuff Hem",material:"Breathable Mid-Weight Vintage Denim",fit:"Slouchy Relaxed Boyfriend Fit",occasion:"Concerts, Street Style & Weekend Hangouts"},
+{cat:"Jeans",name:"Women's Cargo Utility Pocket Wide-Leg Jeans",style:"Multi-Pocket Streetwear Cargo Flap Design",material:"Durable Twill-Weave Washed Denim",fit:"Mid-to-High Rise Loose Utility Fit",occasion:"Y2K Streetwear, Travel & Casual Errands"},
+{cat:"Jeans",name:"Women's High-Rise Sculpting Skinny Ankle Jeans",style:"Sleek Clean Wash + Raw Ankle Hem",material:"Ultra-Stretch Recovery Denim Fabric",fit:"Form-Fitting High-Waisted Skinny Fit",occasion:"Office Casual, Blazers & Everyday Wear"},
+{cat:"Jeans",name:"Women's Patchwork Two-Tone Contrast Denim Jeans",style:"Modern Colorblock Dual-Wash Panel Design",material:"Heavyweight Non-Stretch Cotton Denim",fit:"Straight Wide-Leg Statement Fit",occasion:"Fashion-Forward Streetwear & Social Events"},
+{cat:"Jeans",name:"Women's Cropped Kick-Flare Raw Hem Jeans",style:"Ankle-Length Cropped Flare + Frayed Edge",material:"Soft Flexible Cotton-Blend Stretch Denim",fit:"Mid-Rise Fitted Knee + Mini Flare",occasion:"Spring/Summer Outfits, Sneakers & Heels"},
+{cat:"Jeans",name:"Women's Classic Black High-Waisted Straight Jeans",style:"Fade-Resistant Jet Black Wash + Clean Hem",material:"Premium Soft-Touch Stretch Cotton Denim",fit:"Tailored High-Rise Straight Fit",occasion:"Workwear, Dinner Dates & Versatile Layering"},
+{cat:"Jeans",name:"Women's Paperbag Belted High-Waist Tapered Jeans",style:"Tie-Waist Self Belt + Pleated Front",material:"Lightweight Drapey Lyocell-Cotton Denim",fit:"Cinched High Waist + Relaxed Tapered Leg",occasion:"Brunch, Office Smart-Casual & City Walks"},
+{cat:"Jeans",name:"Men's Slim-Fit Stretch Everyday Tapered Jeans",style:"Modern Clean Dark Indigo Wash + 5 Pockets",material:"98% Cotton 2% Elastane Comfort-Flex Denim",fit:"Slim Through Thigh + Tapered Ankle",occasion:"Daily Casual, Office Smart-Casual & Date Nights"},
+{cat:"Jeans",name:"Men's Loose Baggy Skater Streetwear Denim Jeans",style:"90s Retro Wide-Leg + Vintage Stone Wash",material:"13oz Heavyweight 100% Cotton Denim",fit:"Relaxed Loose Hip & Wide Straight Leg",occasion:"Streetwear, Skateboarding & Casual Hangouts"},
+{cat:"Jeans",name:"Men's Athletic Fit Tapered Jeans (Roomy Thigh)",style:"Clean Mid-Blue Fade + Reinforced Stitching",material:"High-Stretch Performance Cotton Denim",fit:"Extra Room in Seat & Thigh + Tapered Leg",occasion:"Athletic Builds, Everyday Comfort & Travel"},
+{cat:"Jeans",name:"Men's Stacked Skinny Ripped Biker Moto Jeans",style:"Ribbed Knee Panels + Distressed Acid Wash",material:"Super-Stretch Cotton-Spandex Twill Denim",fit:"Stacked Ankle Skinny Streetwear Fit",occasion:"Concerts, Night Out & Urban Street Style"},
+{cat:"Jeans",name:"Men's Classic Straight-Leg Regular Fit Work Jeans",style:"Timeless Medium Stonewash + Heavy Brass Rivets",material:"Durable 100% Ring-Spun Cotton Denim",fit:"Classic Regular Waist & Straight Leg",occasion:"Everyday Wear, Outdoor Work & Boots Pairing"},
+{cat:"Jeans",name:"Men's Carpenter Utility Loop Relaxed Denim Jeans",style:"Hammer Loop + Dual Side Tool Pockets",material:"Rugged Heavy-Duty Washed Canvas Denim",fit:"Relaxed Straight Workwear Fit",occasion:"Streetwear Workwear Trend & Outdoor Activities"},
+{cat:"Jeans",name:"Men's Jet Black Slim-Straight Stretch Denim Jeans",style:"Stay-Black Minimalist Wash + Matte Hardware",material:"Soft Breathable Cotton-Modal Stretch Denim",fit:"Clean Slim-Straight Modern Fit",occasion:"Smart-Casual Dinners, Blazers & Everyday Wear"},
+{cat:"Jeans",name:"Men's Cargo Multi-Pocket Baggy Streetwear Jeans",style:"6-Pocket Gusseted Cargo + Adjustable Hem",material:"Heavy Washed Charcoal Cotton Denim",fit:"Oversized Relaxed Cargo Denim Fit",occasion:"Urban Streetwear, Travel & Casual Outings"},
+{cat:"Jeans",name:"Men's Selvedge Raw Indigo Tapered Heritage Jeans",style:"Red-Line Selvedge Cuff + Classic Button Fly",material:"14oz Raw Unwashed Japanese-Style Denim",fit:"Tailored Slim-Tapered Heritage Fit",occasion:"Denim Enthusiasts, Boots & Smart-Casual Looks"},
+{cat:"Jeans",name:"Men's Light-Wash Vintage Distressed Slim Jeans",style:"Sun-Faded Light Blue + Subtle Whiskering",material:"Soft Broken-In Comfort Stretch Denim",fit:"Modern Slim Fit",occasion:"Summer Outfits, White Tees & Weekend Casual"},
 
 
 
